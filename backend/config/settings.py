@@ -82,7 +82,7 @@ DATABASES = {
         "NAME": "app",
         "USER": "app",
         "PASSWORD": "app",
-        "HOST": "localhost",
+        "HOST": "db",
         "PORT": "5432",
     }
 }
